@@ -3,12 +3,12 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
-<title>Inject History</title><link rel="manifest" href="./manifest.webmanifest?v=1.0.1"><link rel="apple-touch-icon" href="./icon-192.png?v=1.0.1">
+<title>Inject History</title><link rel="manifest" href="./manifest.webmanifest?v=1.0.2"><link rel="apple-touch-icon" href="./icon-192.png?v=1.0.2">
 <style>
 :root{color-scheme:light dark;--bg:#f4f5f7;--card:#fff;--fg:#202126;--muted:#646871;--line:#e0e2e7;--accent:#1269d9;--good:#18774b;--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root{--bg:#101114;--card:#1b1d22;--fg:#f6f7fb;--muted:#a3a6af;--line:#303239;--accent:#70aaff;--good:#63d6a0}}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100%;font-size:16px}body{min-height:100dvh;padding:calc(var(--safe-top) + 18px) max(16px,env(safe-area-inset-right)) calc(var(--safe-bottom) + 20px) max(16px,env(safe-area-inset-left))}
-main{max-width:680px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0 24px}h1{margin:0;font-size:28px;letter-spacing:-.9px}h2{font-size:16px;margin:0 0 12px}.muted{color:var(--muted);font-size:13px}p{line-height:1.5}button,input{font:inherit;border:1px solid var(--line);color:var(--fg);background:var(--card);border-radius:12px;padding:12px 14px;min-height:44px}button{cursor:pointer;font-weight:600}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--accent);color:#fff;border-color:transparent}input{width:100%;font-size:16px}label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px}.login{max-width:450px;margin:42px auto 0}.field{margin-bottom:12px}.row{display:flex;gap:8px;align-items:center}.row>*{min-width:0}.row input{flex:1}.row button{flex-shrink:0}.spread{justify-content:space-between}.stack{display:grid;gap:10px}.records{list-style:none;padding:0;margin:0}.records li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:flex-start;justify-content:space-between}.records li:last-child{border-bottom:0}.value{font-size:17px;font-weight:650;overflow-wrap:anywhere;white-space:pre-wrap}.meta{font-size:12px;color:var(--muted);margin-top:5px}.stamp{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.stamp b{color:var(--fg);font-size:15px}#message,#dataMessage{min-height:20px;white-space:pre-wrap}.error{color:#d34b4b}.status{font-size:13px;color:var(--muted);margin:10px 0}#liveStatus[data-online="true"]{color:var(--good)}#liveStatus[data-online="true"]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-right:6px}details{margin-top:20px}summary{cursor:pointer;color:var(--muted);font-size:14px}.footer{margin-top:16px;text-align:center} [hidden]{display:none!important}
+main{max-width:680px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0 24px}h1{margin:0;font-size:28px;letter-spacing:-.9px}h2{font-size:16px;margin:0 0 12px}.muted{color:var(--muted);font-size:13px}p{line-height:1.5}button,input{font:inherit;border:1px solid var(--line);color:var(--fg);background:var(--card);border-radius:12px;padding:12px 14px;min-height:44px}button{cursor:pointer;font-weight:600}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--accent);color:#fff;border-color:transparent}input{width:100%;font-size:16px}label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px}.login{max-width:450px;margin:42px auto 0}.field{margin-bottom:12px}.row{display:flex;gap:8px;align-items:center}.row>*{min-width:0}.row input{flex:1}.row button{flex-shrink:0}.spread{justify-content:space-between}.stack{display:grid;gap:10px}.records{list-style:none;padding:0;margin:0}.records li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:flex-start;justify-content:space-between}.records li:last-child{border-bottom:0}.value{font-size:17px;font-weight:650;overflow-wrap:anywhere;white-space:pre-wrap}.meta{font-size:12px;color:var(--muted);margin-top:5px}.stamp{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.stamp b{color:var(--fg);font-size:15px}#message,#dataMessage{min-height:20px;white-space:pre-wrap}.error{color:#d34b4b}.status{font-size:13px;color:var(--muted);margin:10px 0}#liveStatus[data-online="true"]{color:var(--good)}#liveStatus[data-online="true"]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-right:6px}details{margin-top:20px}summary{cursor:pointer;color:var(--muted);font-size:14px}.footer{margin-top:16px;text-align:center} [hidden]{display:none!important}.monitor-panel{padding:14px 16px;margin-bottom:5px}.monitor-panel h2{margin:0 0 4px}.monitor-panel button{min-width:112px}.monitor-panel button[data-active="false"]{background:var(--accent);color:#fff;border-color:transparent}#monitorState[data-active="true"]{color:var(--good)}#monitorError{margin:10px 0 0}
 </style></head><body><main>
 <header><div><h1>Inject History</h1><span class="muted">Histórico de seleções</span></div><button id="logout" hidden>Sair</button></header>
 <section id="login" class="panel login"><h2>Entrar</h2><form id="loginForm">
@@ -17,27 +17,64 @@ main{max-width:680px;margin:auto}header{display:flex;align-items:center;justify-
 <div class="stack"><button class="primary" id="signIn" type="submit">Entrar</button><button type="button" id="signUp">Criar conta</button></div>
 <p id="message" class="muted" role="status"></p></form></section>
 <section id="history" hidden>
+<div class="panel monitor-panel"><div class="row spread"><div><h2>Monitoramento</h2><span id="monitorState" class="muted" role="status">Consultando estado…</span></div><button id="monitorToggle" disabled>…</button></div><p id="monitorError" class="muted error" role="status" hidden></p></div>
 <div class="row spread"><span id="status" class="status">Consultando histórico…</span><span id="liveStatus" class="status" role="status">Conectando…</span></div>
 <div class="row" style="margin-bottom:12px"><input id="search" type="search" placeholder="Pesquisar registros" aria-label="Pesquisar registros"></div>
 <section class="panel"><ul class="records" id="records"></ul><p id="dataMessage" class="muted" role="status"></p><button id="more" hidden>Carregar mais</button></section>
-<details><summary>Configurações</summary><div class="panel" style="margin-top:12px"><h2>Atualizações</h2><p class="muted">Versão <span id="version">1.0.1</span> · <span id="versionStatus">Atualizado</span></p><div class="stack"><button id="check">Verificar</button><button id="update" disabled>Atualizar aplicativo</button></div></div></details>
+<details><summary>Configurações</summary><div class="panel" style="margin-top:12px"><h2>Atualizações</h2><p class="muted">Versão <span id="version">1.0.2</span> · <span id="versionStatus">Atualizado</span></p><div class="stack"><button id="check">Verificar</button><button id="update" disabled>Atualizar aplicativo</button></div></div></details>
 </section>
 <div class="footer muted">Horário de Brasília</div>
 </main><script>
 'use strict';
-const VERSION='1.0.1', BASE='https://guxlxthhspbnhysqakme.supabase.co', KEY="sb_publishable_7TcnHo7wiIPXimCL_D54KA_7we_lZ9-", STORE='inject-history-session-v1';
+const VERSION='1.0.2', BASE='https://guxlxthhspbnhysqakme.supabase.co', KEY="sb_publishable_7TcnHo7wiIPXimCL_D54KA_7we_lZ9-", STORE='inject-history-session-v1';
 const $=id=>document.getElementById(id);
 let session=null, rows=[],busy=false, pendingRefresh=false, remote=null, refreshPromise=null;
 function notice(id,text,error=false){$(id).textContent=text;$(id).classList.toggle('error',error)}
 function loadSession(){try{return JSON.parse(localStorage.getItem(STORE)||'null')}catch{return null}}
 function saveSession(s){session=s;try{s?localStorage.setItem(STORE,JSON.stringify(s)):localStorage.removeItem(STORE)}catch{}}
-async function request(path,body,token){const options={method:body===undefined?'GET':'POST',headers:{apikey:KEY,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},cache:'no-store'};if(body!==undefined)options.body=JSON.stringify(body);const res=await fetch(BASE+path,options);const data=await res.json().catch(()=>null);if(!res.ok){let error=new Error(data?.msg||data?.message||data?.error_description||'Falha na conexão');error.status=res.status;throw error}return data}
+async function request(path,body,token,method){const options={method:method||(body===undefined?'GET':'POST'),headers:{apikey:KEY,'Content-Type':'application/json',...(method==='PATCH'?{Prefer:'return=representation'}:{}),...(token?{Authorization:'Bearer '+token}:{})},cache:'no-store'};if(body!==undefined)options.body=JSON.stringify(body);const res=await fetch(BASE+path,options);const data=await res.json().catch(()=>null);if(!res.ok){let error=new Error(data?.msg||data?.message||data?.error_description||'Falha na conexão');error.status=res.status;throw error}return data}
 async function token(){if(!session?.refresh_token)throw new Error('Entre novamente');if(session.access_token&&session.expires_at>Date.now()/1000+60)return session.access_token;if(!refreshPromise){const old=session.refresh_token;refreshPromise=request('/auth/v1/token?grant_type=refresh_token',{refresh_token:old}).then(s=>{if(session?.refresh_token!==old)throw new Error('Sessão encerrada');saveSession(s);return s.access_token}).finally(()=>refreshPromise=null)}return refreshPromise}
 function show(logged){$('login').hidden=logged;$('history').hidden=!logged;$('logout').hidden=!logged}
-async function login(signup){if(!$('loginForm').reportValidity())return;$('signIn').disabled=$('signUp').disabled=true;notice('message','Aguarde…');try{const email=$('email').value.trim(),password=$('password').value;const s=await request(signup?'/auth/v1/signup':'/auth/v1/token?grant_type=password',{email,password});if(!s.access_token){notice('message','Conta criada, confirme o e-mail recebido e volte para entrar');return}saveSession(s);$('password').value='';show(true);startLive();await fetchRows(true)}catch(e){notice('message',e.message,true)}finally{$('signIn').disabled=$('signUp').disabled=false}}
+async function login(signup){if(!$('loginForm').reportValidity())return;$('signIn').disabled=$('signUp').disabled=true;notice('message','Aguarde…');try{const email=$('email').value.trim(),password=$('password').value;const s=await request(signup?'/auth/v1/signup':'/auth/v1/token?grant_type=password',{email,password});if(!s.access_token){notice('message','Conta criada, confirme o e-mail recebido e volte para entrar');return}saveSession(s);$('password').value='';show(true);loadControl();startLive();await fetchRows(true)}catch(e){notice('message',e.message,true)}finally{$('signIn').disabled=$('signUp').disabled=false}}
 $('loginForm').addEventListener('submit',e=>{e.preventDefault();login(false)});$('signUp').onclick=()=>login(true);
-$('logout').onclick=async()=>{const old=session?.access_token;stopLive();saveSession(null);rows=[];pendingRefresh=false;$('records').replaceChildren();show(false);notice('message','');try{if(old)await request('/auth/v1/logout',{},old)}catch{}};
-const fmtDate=new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',year:'numeric'}),fmtTime=new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+$('logout').onclick=async()=>{const old=session?.access_token;stopLive();saveSession(null);monitorControl=null;renderControl();rows=[];pendingRefresh=false;$('records').replaceChildren();show(false);notice('message','');try{if(old)await request('/auth/v1/logout',{},old)}catch{}};
+const fmtDate=new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',year:'numeric'}),fmtTime=new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+let monitorControl=null, controlBusy=false, controlSerial=0;
+function renderControl(){
+ const button=$('monitorToggle'),state=$('monitorState');
+ const enabled=monitorControl?.enabled;
+ state.dataset.active=String(enabled===true);
+ state.textContent=enabled===true?'Ativo · a cada minuto':enabled===false?'Consultas pausadas':'Consultando estado…';
+ button.textContent=enabled===true?'⏸ Pausar':enabled===false?'▶ Iniciar':'…';
+ button.dataset.active=String(enabled===true);
+ button.disabled=controlBusy||typeof enabled!=='boolean';
+ button.setAttribute('aria-label',enabled===true?'Pausar monitoramento':'Iniciar monitoramento');
+}
+function controlError(text){$('monitorError').textContent=text;$('monitorError').hidden=!text}
+async function loadControl(){
+ if(!session||controlBusy)return;
+ const serial=++controlSerial;
+ try{
+  const t=await token();
+  const data=await request('/rest/v1/inject_monitor_control?singleton=eq.true&select=enabled,generation',undefined,t);
+  if(serial!==controlSerial||!session||controlBusy)return;
+  if(!data.length)throw new Error('Controle indisponível');
+  monitorControl=data[0];renderControl();controlError('');
+ }catch(e){if(serial===controlSerial&&session)controlError('Não foi possível consultar o estado')}
+}
+async function toggleMonitor(){
+ if(!session||controlBusy||typeof monitorControl?.enabled!=='boolean')return;
+ ++controlSerial;controlBusy=true;renderControl();controlError('');
+ try{
+  const t=await token();
+  const data=await request('/rest/v1/inject_monitor_control?singleton=eq.true&select=enabled,generation',{enabled:!monitorControl.enabled},t,'PATCH');
+  if(!session)return;
+  if(!data.length)throw new Error('Alteração não autorizada');
+  monitorControl=data[0];
+ }catch(e){if(session)controlError('Não foi possível alterar o monitoramento, tente novamente')}
+ finally{controlBusy=false;renderControl()}
+}
+$('monitorToggle').onclick=toggleMonitor;
 function valueText(v){return v==null?'(vazio)':typeof v==='string'?v:JSON.stringify(v)}
 function render(){const q=$('search').value.trim().toLocaleLowerCase('pt-BR');const view=rows.filter(r=>[valueText(r.value),String(r.count),fmtDate.format(new Date(r.detected_at)),fmtTime.format(new Date(r.detected_at))].join(' ').toLocaleLowerCase('pt-BR').includes(q));$('records').replaceChildren();for(const r of view){const li=document.createElement('li'),left=document.createElement('div'),value=document.createElement('div'),meta=document.createElement('div'),right=document.createElement('div'),time=document.createElement('b'),date=document.createElement('div');value.className='value';value.textContent=valueText(r.value);meta.className='meta';meta.textContent='Count '+r.count+(r.count-r.previous_count>1?' · '+(r.count-r.previous_count-1)+' intermediário(s) não capturado(s)':'');left.append(value,meta);right.className='stamp';time.textContent=fmtTime.format(new Date(r.detected_at));date.textContent=fmtDate.format(new Date(r.detected_at));right.append(time,date);li.append(left,right);$('records').append(li)}notice('dataMessage',view.length?'':q?'Nenhum resultado nos registros carregados':'Nenhuma mudança registrada ainda');$('status').textContent=rows.length+' registro(s) carregado(s)';}
 async function fetchRows(reset){
@@ -79,7 +116,7 @@ async function startLive(){
   joinTimer=setTimeout(fail,12000);
   ws.onopen=()=>{
    if(!current())return;
-   send(topic,'phx_join',{config:{broadcast:{ack:false,self:false},presence:{enabled:false,key:''},postgres_changes:[{event:'INSERT',schema:'public',table:'inject_history'}],private:false},access_token:access},joinRef);
+   send(topic,'phx_join',{config:{broadcast:{ack:false,self:false},presence:{enabled:false,key:''},postgres_changes:[{event:'INSERT',schema:'public',table:'inject_history'},{event:'UPDATE',schema:'public',table:'inject_monitor_control'}],private:false},access_token:access},joinRef);
    heartbeatTimer=setInterval(async()=>{
     if(!current())return;
     if(awaitingHeartbeat!==null){fail();return}
@@ -93,25 +130,25 @@ async function startLive(){
    if(msg.topic==='phoenix'&&msg.event==='phx_reply'&&msg.ref===awaitingHeartbeat){awaitingHeartbeat=null;return}
    if(msg.topic!==topic)return;
    if(msg.event==='phx_reply'&&msg.ref===joinRef){
-    if(msg.payload?.status!=='ok'||!msg.payload?.response?.postgres_changes?.some(v=>v.table==='inject_history')){fail();return}
-    clearTimeout(joinTimer);joinTimer=null;attempt=0;liveStatus(true);fetchRows(true);
-   }else if(msg.event==='postgres_changes'&&joined){fetchRows(true)}
+    if(msg.payload?.status!=='ok'||!['inject_history','inject_monitor_control'].every(table=>msg.payload?.response?.postgres_changes?.some(v=>v.table===table))){fail();return}
+    clearTimeout(joinTimer);joinTimer=null;attempt=0;liveStatus(true);fetchRows(true);loadControl();
+   }else if(msg.event==='postgres_changes'&&joined){if(msg.payload?.data?.table==='inject_monitor_control')loadControl();else{fetchRows(true);if(!msg.payload?.data?.table)loadControl()}}
    else if(msg.event==='phx_close'||msg.event==='phx_error'||msg.event==='system'&&msg.payload?.status==='error'){fail()}
   };
   ws.onerror=fail;ws.onclose=fail;
  }catch{if(gen===liveGen)retryLive()}
  finally{if(gen===liveGen)connecting=false}
 }
-function resumeLive(){if(!session||document.hidden)return;fetchRows(true);if(!socket||socket.readyState!==WebSocket.OPEN){stopLive();startLive()}}
+function resumeLive(){if(!session||document.hidden)return;fetchRows(true);loadControl();if(!socket||socket.readyState!==WebSocket.OPEN){stopLive();startLive()}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopLive();else resumeLive()});
 window.addEventListener('pageshow',e=>{if(e.persisted)resumeLive()});
 window.addEventListener('online',resumeLive);
 window.addEventListener('offline',stopLive);
 // Fallback somente no banco Supabase e apenas quando a conexão ao vivo não estiver disponível.
-setInterval(()=>{if(session&&!document.hidden&&!joined){fetchRows(true);startLive()}},60000);
+setInterval(()=>{if(session&&!document.hidden&&!joined){fetchRows(true);loadControl();startLive()}},60000);
 function newer(a,b){const x=a.split('.').map(Number),y=b.split('.').map(Number);for(let i=0;i<3;i++){if(x[i]!==y[i])return x[i]>y[i]}return false}
 function update(){const url=new URL(location.href);url.searchParams.set('v',remote);url.searchParams.set('t',Date.now());location.replace(url)}
 async function versionCheck(auto){try{const r=await fetch('./version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const d=await r.json();if(!/^\d+\.\d+\.\d+$/.test(d.version))throw Error();remote=d.version;const available=newer(remote,VERSION);$('versionStatus').textContent=available?'Nova versão disponível':'Atualizado';$('update').disabled=!available;if(auto&&available&&new URL(location.href).searchParams.get('v')!==remote)update()}catch{$('versionStatus').textContent='Não foi possível verificar'}}
 $('check').onclick=()=>versionCheck(false);$('update').onclick=update;versionCheck(true);
-session=loadSession();if(session){show(true);fetchRows(true);startLive()}else{show(false)}
+session=loadSession();if(session){show(true);fetchRows(true);loadControl();startLive()}else{show(false)}
 </script></body></html>
